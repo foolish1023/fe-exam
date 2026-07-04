@@ -1740,6 +1740,14 @@
     margin: 0;
     color: var(--text);
   }
+  .lesson-fig {
+    margin: 20px 0 4px;
+    padding: 16px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+  .lesson-fig svg { width: 100%; height: auto; display: block; }
   .lesson-summary {
     padding: 18px 22px;
     background: var(--surface-2);
@@ -2867,6 +2875,7 @@
         </div>
       </div>
       <div class="lesson-summary">${renderLessonBody(topic.summary)}</div>
+      ${topic.diagram ? `<figure class="lesson-fig" role="img" aria-label="${escapeHtml(topic.title)}の図解">${topic.diagram}</figure>` : ''}
 
       ${sectionsHtml}
       ${pointsHtml}
