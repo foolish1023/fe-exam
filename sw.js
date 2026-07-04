@@ -1,6 +1,6 @@
 // 基本情報技術者試験 — Service Worker
 // キャッシュ戦略: HTMLはnetwork-first（更新を素早く反映）、アセットはcache-first
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.3.0';
 const CACHE = `fe-exam-${VERSION}`;
 const ASSETS = [
   './',
